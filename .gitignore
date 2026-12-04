@@ -1,0 +1,18 @@
+# Secrets and local config
+.env
+.env.*
+
+# Backups and build leftovers
+*.bak
+*.bak.*
+*~
+*.map
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor folders
+.vscode/
+.idea/
+*.swp
